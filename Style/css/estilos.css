@@ -1,0 +1,18 @@
+.titulos{
+    color: brown;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.div01{
+    border: 2px, red;
+    padding: 6px;
+}
+.div02{
+    background-color: blueviolet;
+}
+.div03{
+    background-color: royalblue;
+}
+.div04{
+    background-color: blue;
+}
